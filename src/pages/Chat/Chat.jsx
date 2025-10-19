@@ -1,9 +1,17 @@
 import React from 'react'
 import './Chat.css'
+import LeftSidebar from '../../components/LeftSidebar/LeftSidebar'
+import RightSidebar from '../../components/RightSidebar/RightSidebar'
+import ChatBox from '../../components/ChatBox/ChatBox' // ? add this import
+
 const Chat = () => {
   return (
-    <div>
-      we are on the chat page
+    <div className='chat'>
+      <div className="chat-container">
+        <LeftSidebar />
+        <ChatBox />
+        <RightSidebar />
+      </div>
     </div>
   )
 }
